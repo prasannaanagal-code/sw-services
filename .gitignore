@@ -1,0 +1,93 @@
+# ──────────────── Build output ────────────────
+target/
+build/
+out/
+*.jar
+*.war
+*.ear
+*.class
+*.log
+
+# ──────────────── Maven ────────────────
+.mvn/
+mvnw
+mvnw.cmd
+dependency-reduced-pom.xml
+buildNumber.properties
+release.properties
+pom.xml.versionsBackup
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+
+# ──────────────── Spring Boot ────────────────
+HELP.md
+spring-shell.log
+
+# ──────────────── IDE ────────────────
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# Eclipse / STS
+.settings/
+.project
+.classpath
+.factorypath
+.springBeans
+.sts4-cache
+bin/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ──────────────── OS ────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ──────────────── Secrets / local config ────────────────
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-secret.properties
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+
+# ──────────────── Docker ────────────────
+docker-compose.override.yml
+.docker/
+
+# ──────────────── Logs / temp ────────────────
+logs/
+*.log
+*.tmp
+*.bak
+hs_err_pid*
+
+# ──────────────── Test / coverage ────────────────
+.surefire-*
+coverage/
+jacoco.exec
+*.coverage
+
+# ──────────────── Generated TypeScript (typescript-generator-maven-plugin) ────────────────
+generated-sources/
+*.d.ts

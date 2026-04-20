@@ -1,0 +1,50 @@
+# Keep the Docker build context minimal — speeds up builds
+# and avoids leaking unrelated files into the image.
+
+# Build output (the Dockerfile builds from source)
+target/
+build/
+out/
+*.jar
+*.war
+*.class
+
+# VCS
+.git/
+.gitignore
+.gitattributes
+
+# CI / GitHub
+.github/
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+.settings/
+.project
+.classpath
+
+# Local secrets / env
+.env
+.env.local
+.env.*.local
+secrets/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Docs not needed at build time
+docs/
+*.md
+!README.md
+
+# Tests / postman (not needed in image)
+sw-services-postman.json
+
+# Logs / temp
+*.log
+logs/
+*.tmp
+*.bak
